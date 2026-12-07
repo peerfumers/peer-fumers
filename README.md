@@ -13,7 +13,8 @@ Peer-fumers is a perfume maker's notebook for the home bench: an ingredient libr
 
 - It installs for your user only: no administrator rights, no Python, no account.
 - The installer is not signed yet, so Windows may warn that it comes from an unknown publisher. Choose **More info**, then **Run anyway**.
-- The Start menu gets **Peer-fumers** and **Peer-fumers (demo)**. The demo opens with sample formulas and materials and never touches your own archive: a good place to look around first.
+- Peer-fumers appears in the Start menu (and, if you keep the box ticked, on the desktop).
+- To look around first, open **Settings > Data & backup > Open the demo**: a separate Peer-fumers with sample formulas and materials, clearly marked, that never touches your own archive.
 - To upgrade, run the new installer over the old one. Your data stay where they are.
 
 ## Your data stay with you
@@ -21,6 +22,7 @@ Peer-fumers is a perfume maker's notebook for the home bench: an ingredient libr
 - Everything is kept in your own folder, `%LOCALAPPDATA%\Peer-fumers`. Upgrading or uninstalling the program never touches it.
 - While Peer-fumers runs, it makes a daily backup of your archive. In **Settings > Data & backup** you can choose the folder: another disk or a synchronised folder (OneDrive, Dropbox) also protects you from a broken disk.
 - The program works offline and answers only to your own computer. It goes online only when you ask it to look up a material in open sources such as PubChem, Wikidata and ChEBI: it then sends the material's name or CAS number, nothing about you.
+- Once a day at start-up it also asks this page whether a newer version exists, sending only the program's name and version. A new version shows a notice with a link here; nothing is downloaded or installed by itself. **Settings > Preferences > Updates** switches the check off.
 
 ## Using it
 
