@@ -12,7 +12,7 @@ Peer-fumers is a perfume maker's notebook for the home bench: an ingredient libr
 **Windows 10 and 11, 64-bit:** download `Peer-fumers-Setup-<version>.exe` from the [latest release](https://github.com/peerfumers/peer-fumers/releases/latest) and run it.
 
 - It installs for your user only: no administrator rights, no Python, no account.
-- The installer is not signed yet, so Windows may warn that it comes from an unknown publisher. Choose **More info**, then **Run anyway**.
+- The installer is not signed (a code-signing certificate is paid and would print a person's name), so Windows may show **Windows protected your PC** or say the publisher is unknown. That warning is about the missing signature, not about the program: choose **More info**, then **Run anyway**.
 - Peer-fumers appears in the Start menu (and, if you keep the box ticked, on the desktop).
 - To look around first, open **Settings > Data & backup > Open the demo**: a separate Peer-fumers with sample formulas and materials, clearly marked, that never touches your own archive.
 - To upgrade, run the new installer over the old one. Your data stay where they are.
@@ -35,8 +35,8 @@ Peer-fumers is a perfume maker's notebook for the home bench: an ingredient libr
 A *peer* is an equal: Peer-fumers is made by one perfume maker for the others.
 
 - **Free for everyone.** No paid version, no locked features, no account. Hobby and business use are both welcome, making and selling perfumes included.
-- **Supported by its users.** Voluntary tips repay development time and buy new raw materials to evaluate.
-- **A starter set that grows.** Every material bought with tips is smelled, measured and described, then added to the starter set that everyone receives with the next update.
+- **Supported by its users.** Voluntary tips repay development time and buy, or repay, the raw materials evaluated for everyone.
+- **A starter set that grows.** Every material bought or repaid with tips is smelled, measured and described, then added to the starter set that everyone receives with the next update.
 
 If Peer-fumers helps you, you can leave a tip on [Ko-fi](https://ko-fi.com/peerfumers). Nothing is ever asked in exchange.
 
