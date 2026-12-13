@@ -2,7 +2,7 @@
 
 **From one perfume maker to another. Free for everyone, supported by its users.**
 
-Peer-fumers is a perfume maker's notebook for the home bench: an ingredient library, formulas and accords in grams with dilutions and solvents, an analysis with a hypothetical dry-down, IFRA Standards screening, stock and guided weighing, batches with labels, a notebook, and Learn pages that explain the why. It runs entirely on your own computer.
+Peer-fumers is a perfume maker's notebook for the home bench: a library of aroma materials, formulas and accords in grams with dilutions and solvents, designs you can turn into a vial, an analysis with a hypothetical dry-down, IFRA Standards screening, stock and guided weighing, batches with labels, a notebook, and Learn pages that explain the why. It runs entirely on your own computer.
 
 > *I make perfume as a hobby. By day I'm a researcher and I teach engineering at a university, so I built the tool I wanted at my own bench: exact numbers, a source for every value, and pages that explain the why. I hope it helps at yours.*
 > — Giò
@@ -27,7 +27,8 @@ Peer-fumers is a perfume maker's notebook for the home bench: an ingredient libr
 ## Using it
 
 - Peer-fumers opens in a window of its own (Microsoft Edge or Google Chrome, without tabs or address bar). Close the window, or use **Quit** (the power icon), to stop it; a last backup is made first. **Settings > Preferences > Window** can choose a normal browser tab instead.
-- To start your own archive, add materials one by one, or add the **Starter set** (**Settings > Data & backup**): ten common aroma materials with working dilutions and a test formula.
+- To start your own archive, add materials one by one (**Find material** looks them up in open sources; **Find several materials** takes a whole list), or add the **Starter set** (**Settings > Data & backup**): ten common aroma materials with working dilutions and a test formula.
+- The **Guide** in the top bar lists every function, what it is for and where to find it.
 - Many pages have a **?** that leads to the Learn page explaining the topic.
 
 ## Why "Peer"
