@@ -1,5 +1,20 @@
 # Changes
 
+## 0.23.0
+
+- **Design history:** every Save of a design is kept. The new History tab lists each version with its date, what changed from the one before and the vials made from it; give a version a name ("more amber") to find it again.
+- **Look at an old version** with its live analysis, read only; **compare** any two versions material by material, with what they have in common; **restore** one as the newest version (nothing is lost) or **duplicate** it as a new design.
+- Versions a vial was made from are recovered from the vials when you update, and cannot be deleted. Saving a design that did not change no longer makes a new version.
+- **Estimated pyramid:** when the pyramid suggested from tenacity or vapor pressure differs from the card, a Use button sets it, marked as estimated, with Undo.
+- **The old research engine is gone.** Find material, Find several materials and Find data replace it. Research saved by earlier versions can still be reviewed and applied; the Keller, Arctander and EPA data and the source directory are no longer part of the program. Importing your own source observations (CSV/JSON) stays in Settings › Data sources.
+- **Materials grid:** a filter in every column header (tick values with their counts, empty or not, a range of numbers, text that contains), shown as labels above the grid. A View menu with ready views (Olfactory, Physical, Stock and prices, Use in formulas, Everything) and your own views, saved in the archive with their columns, sort and filters. Show all / Hide all in Columns; pyramid, families, tags and flags look as on the material card; Export view downloads what you see as CSV; the instructions are behind Keys.
+- **From the analysis to the grid:** every analysis now ends with *Data behind this analysis*: which data the cards are missing, how much of the formula that is, and *Complete in the grid* to open the grid with only those materials and their columns first. A ready view *Analysis data* shows the columns the analysis uses.
+- **Look up online:** the missing vapor pressures can be looked up in PubChem and Wikidata by exact CAS. You see each value with its source and a warning when it is estimated or far from room temperature; nothing is written until you apply, and Undo puts everything back.
+- **Peer-fumers opens on the Guide**, the welcome page, and so do the logo and the name in the top bar; the Dashboard is one click away. With an empty archive the starter set is offered there too. In the Formulas menu, *Compose* is now *Compose, view, or edit*.
+- **Material sources is hidden** for now: Find material, Find several materials and Find data on the card do its job. Nothing is deleted, and observations already recorded on a card can still be read there.
+- **Two new Learn pages.** *Where to find data*: what to look for and where (vapor pressure, tenacity, odour, density, CAS, IFRA limits), with links to producer compendia, supplier pages, olfactory references, chemistry databases and research datasets, each one checked. *Scent vocabulary*: the Osmo families, descriptors, textures and sensations. Settings no longer has a Data sources tab: Find material and Find several materials are in Aroma materials › More.
+- **Fixed:** Make it real with an amount that is not a whole number (for example 1.2 g) gave a server error.
+
 ## 0.22.0
 
 - **Designs:** a design is now a thought experiment of its own (Formulas › Compose › Designs): the neat formula in parts, the form to weigh each material from (the usual one, a vial you own, or a dilution to make), a live analysis beside the table, IFRA screening, Inspire, Rescale, rows you can leave out, Duplicate design.

@@ -27,8 +27,8 @@ Peer-fumers is a perfume maker's notebook for the home bench: a library of aroma
 ## Using it
 
 - Peer-fumers opens in a window of its own (Microsoft Edge or Google Chrome, without tabs or address bar). Close the window, or use **Quit** (the power icon), to stop it; a last backup is made first. **Settings > Preferences > Window** can choose a normal browser tab instead.
-- To start your own archive, add materials one by one (**Find material** looks them up in open sources; **Find several materials** takes a whole list), or add the **Starter set** (**Settings > Data & backup**): ten common aroma materials with working dilutions and a test formula.
-- The **Guide** in the top bar lists every function, what it is for and where to find it.
+- To start your own archive, add materials one by one (**Find material** looks them up in open sources; **Find several materials** takes a whole list), or add the **Starter set** (offered on the Guide while the archive is empty, and in **Settings > Data & backup**): ten common aroma materials with working dilutions and a test formula.
+- Peer-fumers opens on the **Guide**, which lists every function, what it is for and where to find it.
 - Many pages have a **?** that leads to the Learn page explaining the topic.
 
 ## Why "Peer"
