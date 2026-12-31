@@ -29,6 +29,7 @@ Peer-fumers is a perfume maker's notebook for the home bench: a library of aroma
 - Peer-fumers opens in a window of its own (Microsoft Edge or Google Chrome, without tabs or address bar). Close the window, or use **Quit** (the power icon), to stop it; a last backup is made first. **Settings > Preferences > Window** can choose a normal browser tab instead.
 - To start your own archive, add materials one by one (**Find material** looks them up in open sources; **Find several materials** takes a whole list), or add the **Starter set** (offered on the Guide while the archive is empty, and in **Settings > Data & backup**): ten common aroma materials with working dilutions and a test formula.
 - Peer-fumers opens on the **Guide**, which lists every function, what it is for and where to find it.
+- **Share…** on a formula, accord, design or drop sketch makes a picture and a text for a post, or a file for another Peer-fumers. You decide how much: only the notes, the materials without amounts, or everything. The program sends nothing by itself.
 - Many pages have a **?** that leads to the Learn page explaining the topic.
 
 ## Why "Peer"
@@ -36,10 +37,10 @@ Peer-fumers is a perfume maker's notebook for the home bench: a library of aroma
 A *peer* is an equal: Peer-fumers is made by one perfume maker for the others.
 
 - **Free for everyone.** No paid version, no locked features, no account. Hobby and business use are both welcome, making and selling perfumes included.
-- **Supported by its users.** Voluntary tips repay development time and buy, or repay, the raw materials evaluated for everyone.
+- **Supported by its users.** Voluntary tips become new material cards (a material bought, smelled, measured and described, then given to everyone), new functions and new Learn pages.
 - **A starter set that grows.** Every material bought or repaid with tips is smelled, measured and described, then added to the starter set that everyone receives with the next update.
 
-If Peer-fumers helps you, you can leave a tip on [Ko-fi](https://ko-fi.com/peerfumers). Nothing is ever asked in exchange.
+If Peer-fumers helps you, you can leave a tip on [Ko-fi](https://ko-fi.com/peerfumers). Nothing is ever asked in exchange. Missing something? Write to [peerfumers@gmail.com](mailto:peerfumers@gmail.com), tip or no tip: every idea is read, and the useful ones for everyone come first.
 
 ## Licence
 

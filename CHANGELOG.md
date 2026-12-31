@@ -1,5 +1,27 @@
 # Changes
 
+## 0.24.0
+
+- **Share… decides with you how much to show.** For a formula, an accord, a design or a drop sketch choose *Notes* (only the pyramid), *Materials* (no amounts) or *Everything*. It opens on Notes and remembers your choice for each recipe.
+- **A picture and a text for your post:** portrait or landscape, light or dark, and for the notes a style (Stained glass, Glow, Bands or Ink), to save or copy, with a short text (it counts characters the way X does), a long one, one for forums and an image description. You can edit all of them.
+- **Send a recipe to another Peer-fumers** as a text to paste in any message or as a file. Designs and drop sketches can now be shared too. *Import shared* reads the pasted message or the file and shows what will change first.
+- **Your signature:** an optional name in Settings › Preferences. A recipe you receive says who made it (*by Anna*); once you change it, it says *Based on Garden by Anna*, and the credit follows it into copies, designs and vials.
+- **Share a material card,** value by value: what you wrote yourself is ticked, what comes from other sources is not and travels with its source. Prices, stock and suppliers never leave. On arrival you choose which values to take, with Undo.
+- **Dilutions count in your stock:** a vial counts for the neat material it holds (20 g at 10% are 2 g) in the list, on the card, in *To reorder* and in the Dashboard.
+- **Stock count by material:** bottles and vials together, with the neat material in each and in all. *Add a dilution* records a vial you find on the shelf, taking nothing from stock.
+- **A stronger vial when you need it:** when a formula or a batch needs a dilution you do not have, and there is not enough material, it is taken from a stronger vial in the same solvent and completed with solvent. The batch tells you how much to weigh.
+- **Make a dilution, from the calculator to the shelf:** choose the material and the bottle to fill, write what you really weighed and the solvent follows. One click records the vial, takes what you used from stock and remembers the empty bottle. It can start from a stronger vial too.
+- **All your materials in one file:** *Export all materials* saves every card with its sources, and stock and prices if you want, without any formula. *Import materials* brings them into another Peer-fumers: you see what is new, what fills a gap and what is different, choose what to keep, and can undo it.
+- **Live analysis in formulas and accords,** as in Designs: the pyramid, the families, the dry-down, the missing data and IFRA beside the table, following every saved change. On wide windows it is there from the start; on narrow ones the *Live analysis* button opens it. Hide it and it stays hidden.
+- **One colour for each stage of the pyramid** everywhere: formulas, analysis, designs, material cards and Learn. Green is always Top.
+- **Pictures in the Notebook:** add, drop or paste them in a page. They are made smaller, and hidden data such as the place and the camera are removed. A click shows them large.
+- **The Notebook knows your designs:** a page can belong to a design and remembers which version it is about; [[name]] links designs too, and a design lists its pages and those of its vials.
+- **Backups with pictures:** the automatic backup copies each picture once, in a `pictures` folder beside the daily files. Export archive gives a .zip when pages have pictures, and Restore reads both kinds. Settings › Data & backup says if a picture is missing and helps to find it.
+- **A new Guide page:** what is new in each version, the path of the work in five steps, larger text, and what the tips are used for. With an empty archive it shows the first steps.
+- **Thanks to:** the Credits page opens with the names of the people who help Peer-fumers, only with their permission. It is one click away, from the top bar, the Guide and the Dashboard.
+- **Fixed:** "Include the formula's notes" had no effect when sharing. Material cards created from a shared formula recorded their data as entered by hand; now they name who sent them. Material cards exported as JSON by some earlier versions were refused. The vials on a material card are listed from the strongest to the weakest, not as text.
+- Your archive is upgraded at the first start (schema 31), after the usual safety copy. Version 0.23.0 cannot open an upgraded archive.
+
 ## 0.23.0
 
 - **Design history:** every Save of a design is kept. The new History tab lists each version with its date, what changed from the one before and the vials made from it; give a version a name ("more amber") to find it again.
